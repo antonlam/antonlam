@@ -4,8 +4,12 @@
 
 ## 👨🏻‍💻 About Me
 - 🌱 I’m currently learning everything that I am interested!
-- 💼 My background: <a href="https://www.ee.cuhk.edu.hk/en-gb/">The Chinese University of Hong Kong Electronic Engineering</a> Undergraduate student.
-- 🛠️ Skills: Python, HTML, CSS, C, Arduino, Fusion 360, Soldwork, etc...
+- 💼 My background: 
+  - <a href="https://www.ee.cuhk.edu.hk/en-gb/">The Chinese University of Hong Kong Electronic Engineering</a> Undergraduate student.
+  - Hong Kong Microelectronics Research and Development Institute (MRDI) Associate Engineer
+- 🛠️ Skills: 
+  - Software: Python, HTML, CSS, C, Arduino, git, etc...
+  - Computer-Aided Design(CAD): Fusion 360, Solidwork, etc...
 - 🌍 Location: Hong Kong
 - 🎯 Goals: Complete a Master's Degree
 - 💬  Feel free to reach out to me for consultation.
@@ -20,7 +24,18 @@
     <a href= "mailto:antonlam1228@gmail.com"><img src="https://bucket-image.inkmaginecms.com/version/hd/cabinet/files/consoles/1/teams/1/2022/10/27vRUSykQnhapOEzcMu3zFFEe8GKDwc3uuhhDqW5.png" alt="Email" style="width:50px;height:50px;border-radius:10px"></a>
 </p>
 
-Feel free to check out my repositories and connect with me!
+Map illustrating the countries and cities I have visited.
+
+<section>
+  <h2>World Map</h2>
+  <iframe
+    src="https://www.visitedplaces.com/view/?map=world"
+    width="100%"
+    height="500"
+    style="border:0;"
+    loading="lazy">
+  </iframe>
+</section>
 
 ```geojson
 {
@@ -2711,5 +2726,3 @@ Feel free to check out my repositories and connect with me!
   ]
 }
 ```
-
-![](https://raw.githubusercontent.com/Trilokia/Trilokia/379277808c61ef204768a61bbc5d25bc7798ccf1/bottom_header.svg)
