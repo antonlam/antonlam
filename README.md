@@ -15,7 +15,7 @@
 - 💬  Feel free to reach out to me for consultation.
 - ✉️  You can email me at <a href= "mailto:antonlam1228@gmail.com">antonlam1228@gmail.com</a>. I'm going to response as soon as possible
 - 📄  You can check my <a href="https://www.linkedin.com/in/sun-yui-lam-b06a43346/">LinkedIn</a> for more details about work experience.
-- [More details](https://antonlam.github.io/Self-Intro/)
+- [More details](https://antonlam.com)
 
 ## 📫 Connect with Me
 <p align="center">
